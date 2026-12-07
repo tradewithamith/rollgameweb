@@ -1,0 +1,7 @@
+<View className="overlayCard">
+  <Image src="{{FBInstant.player.photo}}" className="playerAvatar" />
+  <View className="playerMeta">
+    <Text content="{{FBInstant.player.name}}" className="playerName" />
+    <Text content="{{subtitle}}" className="playerSub" />
+  </View>
+</View>

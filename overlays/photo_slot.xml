@@ -1,0 +1,3 @@
+<View className="slotPhotoWrap">
+  <Image src="{{FBInstant.player.photo}}" className="slotPhotoImg" />
+</View>

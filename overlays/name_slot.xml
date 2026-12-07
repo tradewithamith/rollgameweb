@@ -1,0 +1,3 @@
+<View className="slotNameWrap">
+  <Text content="{{FBInstant.player.name}}" className="slotNameText" />
+</View>

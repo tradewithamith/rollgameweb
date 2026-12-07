@@ -1,0 +1,4 @@
+<View className="resultHero">
+  <Image src="{{FBInstant.player.photo}}" className="resultHeroPhoto" />
+  <Text content="{{FBInstant.player.name}}" className="resultHeroName" />
+</View>
